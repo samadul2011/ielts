@@ -1,0 +1,119 @@
+{
+  "prompts": [
+    {
+      "id": "part1-1",
+      "title": "Part 1: Daily Life",
+      "prompt": "Describe your daily routine. What time do you usually wake up and why?"
+    },
+    {
+      "id": "part2-1",
+      "title": "Part 2: Long Turn",
+      "prompt": "Describe a memorable journey you have taken. You should say where you went, who you went with, and why it was memorable."
+    },
+    {
+      "id": "part1-2",
+      "title": "Part 1: Hobbies",
+      "prompt": "What do you like to do in your spare time? How long have you been doing this hobby?"
+    },
+    {
+      "id": "part1-3",
+      "title": "Part 1: Food",
+      "prompt": "What is your favorite type of food? Do you prefer eating at home or at a restaurant?"
+    },
+    {
+      "id": "part2-2",
+      "title": "Part 2: Long Turn",
+      "prompt": "Describe a museum that you have visited. You should say where it is, what you saw there, and if you would recommend it to others."
+    },
+    {
+      "id": "part2-3",
+      "title": "Part 2: Long Turn",
+      "prompt": "Describe a person who has helped you in some way. You should say who the person is, how they helped you, and how you felt about it."
+    },
+    {
+      "id": "part3-1",
+      "title": "Part 3: Discussion",
+      "prompt": "How has technology changed the way people communicate in your country? Do you think this is a positive or negative development?"
+    },
+    {
+      "id": "part3-2",
+      "title": "Part 3: Discussion",
+      "prompt": "What are the qualities of a good teacher? Do you think the role of teachers will change in the future due to artificial intelligence?"
+    },
+    {
+      "id": "part1-4",
+      "title": "Part 1: Home",
+      "prompt": "Do you live in a house or an apartment? Which is your favorite room in your home and why?"
+    },
+    {
+      "id": "part1-5",
+      "title": "Part 1: Friends",
+      "prompt": "How often do you see your friends? What kind of things do you do together?"
+    },
+    {
+      "id": "part2-4",
+      "title": "Part 2: Long Turn",
+      "prompt": "Describe a member of your family you are close to. You should say who they are, what they are like, and why you are close to them."
+    },
+    {
+      "id": "part2-5",
+      "title": "Part 2: Long Turn",
+      "prompt": "Describe a beautiful city you have visited. You should say where it is, when you went there, and what you liked most about it."
+    },
+    {
+      "id": "part3-3",
+      "title": "Part 3: Discussion",
+      "prompt": "Whose responsibility is it to protect the environment? What can individuals do to help?"
+    },
+    {
+      "id": "part3-4",
+      "title": "Part 3: Discussion",
+      "prompt": "Why are some sports more popular than others? Do you think athletes should be paid high salaries?"
+    },
+    {
+      "id": "part1-6",
+      "title": "Part 1: Photography",
+      "prompt": "Do you like taking photos? What kind of things do you like to photograph?"
+    },
+    {
+      "id": "part1-7",
+      "title": "Part 1: Music",
+      "prompt": "What kind of music do you like listening to? Have you ever learned to play a musical instrument?"
+    },
+    {
+      "id": "part2-6",
+      "title": "Part 2: Long Turn",
+      "prompt": "Describe a book that you have read recently. You should say what the book is about, why you decided to read it, and if you enjoyed it."
+    },
+    {
+      "id": "part2-7",
+      "title": "Part 2: Long Turn",
+      "prompt": "Describe a movie that you enjoyed watching. You should say what the movie was, who you watched it with, and why you liked it."
+    },
+    {
+      "id": "part1-8",
+      "title": "Part 1: Computers",
+      "prompt": "How often do you use a computer? What do you usually use it for?"
+    },
+    {
+      "id": "part1-9",
+      "title": "Part 1: Flowers",
+      "prompt": "Do you like flowers? What kind of flowers are popular in your country?"
+    },
+    {
+      "id": "part2-8",
+      "title": "Part 2: Long Turn",
+      "prompt": "Describe a special gift that you received from someone. You should say what the gift was, who gave it to you, and why it was special."
+    },
+    {
+      "id": "part3-5",
+      "title": "Part 3: Discussion",
+      "prompt": "What are the most common health problems in your country? What can people do to lead a healthier lifestyle?"
+    },
+    {
+      "id": "part1-10",
+      "title": "Part 1: Languages",
+      "prompt": "How many languages do you speak? Why are you learning English?"
+    }
+  ]
+}

@@ -1,0 +1,536 @@
+{
+  "tests": [
+    {
+      "id": "listen-1",
+      "title": "Listening Practice 1",
+      "passage": "Today we will discuss the changes in public transportation. The city has added new bus routes and reduced fares for students. Commuters are encouraged to use digital tickets to save time.",
+      "description": "Short listening passage for TTS."
+    },
+    {
+      "id": "listen-2",
+      "title": "Listening Practice 2",
+      "passage": "In this lecture, the professor explains how climate affects crop growth. Farmers must plan irrigation carefully and choose crops suitable for seasonal rainfall.",
+      "description": "Second practice passage."
+    },
+    {
+      "id": "listen-3",
+      "title": "Listening Practice 3",
+      "passage": "Good morning, everyone. Welcome to our discussion on sustainable living. Today, we'll explore how individuals can reduce their environmental impact through simple daily choices. First, let's talk about transportation. Many people rely on cars for commuting, but switching to public transport, cycling, or walking can significantly lower carbon emissions. For instance, taking the bus instead of driving can reduce your carbon footprint by up to 50%. Additionally, carpooling with colleagues or neighbors is another effective way to share the journey and minimize pollution. Now, moving on to energy consumption at home. Using energy-efficient appliances and LED bulbs can save electricity. Remember to unplug devices when not in use to avoid phantom loads. Solar panels are becoming more affordable and can generate clean energy for your household. Water conservation is equally important. Fixing leaky faucets and installing low-flow showerheads can save thousands of liters of water annually. In the kitchen, try to reduce food waste by planning meals and using leftovers creatively. Composting organic waste not only reduces landfill contributions but also creates nutrient-rich soil for gardening. Shopping sustainably means choosing products with minimal packaging and supporting local farmers. Bring your own reusable bags, bottles, and containers to avoid single-use plastics. Lastly, educating yourself and others about environmental issues can amplify your impact. Join community groups or online forums to stay informed and motivated. By making these small changes, we can all contribute to a healthier planet. Thank you for your attention.",
+      "description": "Extended listening passage on sustainable living.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "What is the main topic of the passage?",
+          "options": [
+            "Reducing carbon emissions through transportation",
+            "Sustainable living and environmental impact",
+            "Energy-efficient appliances",
+            "Water conservation methods"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "How much can taking the bus reduce your carbon footprint?",
+          "options": [
+            "Up to 20%",
+            "Up to 50%",
+            "Up to 70%",
+            "Up to 100%"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What is suggested to avoid phantom loads?",
+          "options": [
+            "Use LED bulbs",
+            "Unplug devices when not in use",
+            "Install solar panels",
+            "Fix leaky faucets"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "What can composting do?",
+          "options": [
+            "Increase landfill waste",
+            "Create nutrient-rich soil",
+            "Save electricity",
+            "Reduce water usage"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "listen-4",
+      "title": "Listening Practice 4",
+      "passage": "Hello, students. In today's lecture, we'll delve into the fascinating world of artificial intelligence and its applications in education. Artificial intelligence, or AI, refers to machines performing tasks that typically require human intelligence, such as recognizing patterns, making decisions, and learning from data. In education, AI is revolutionizing how we teach and learn. For example, adaptive learning platforms use AI to personalize lessons based on a student's strengths and weaknesses. If a student struggles with algebra, the system can provide additional exercises and explanations tailored to their needs. Chatbots and virtual assistants can answer questions instantly, freeing up teachers' time for more interactive activities. AI-powered grading tools can evaluate assignments quickly and consistently, providing feedback in real-time. However, there are challenges to consider. Privacy concerns arise when collecting student data for AI analysis. We must ensure that data is handled securely and ethically. Additionally, there's the risk of over-reliance on technology, potentially diminishing critical thinking skills. Teachers play a crucial role in guiding students on how to use AI tools effectively. Looking ahead, AI will continue to evolve, offering new opportunities for innovative teaching methods. Virtual reality combined with AI could create immersive learning experiences, transporting students to historical events or inside the human body for biology lessons. As we embrace these technologies, it's essential to maintain a balance between technological advancement and human-centered education. Thank you for listening.",
+      "description": "Lecture on AI in education.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "What does AI stand for?",
+          "options": [
+            "Advanced Internet",
+            "Artificial Intelligence",
+            "Automated Instruction",
+            "Adaptive Integration"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "How do adaptive learning platforms work?",
+          "options": [
+            "Provide the same lessons to all",
+            "Personalize lessons based on student needs",
+            "Ignore student weaknesses",
+            "Only focus on strengths"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What is a challenge mentioned?",
+          "options": [
+            "Lack of AI tools",
+            "Privacy concerns with student data",
+            "Too much teacher time",
+            "Slow grading"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "What future combination is mentioned?",
+          "options": [
+            "AI and historical events",
+            "Virtual reality and AI",
+            "Biology and human body",
+            "Immersive learning only"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "listen-5",
+      "title": "Listening Practice 5",
+      "passage": "Welcome to our podcast on global health challenges. Today, we're focusing on the impact of urbanization on public health. As more people move to cities, several health issues emerge. First, air pollution from vehicles and industries can lead to respiratory problems like asthma and lung cancer. Urban dwellers are exposed to higher levels of particulate matter, which can enter the bloodstream and cause cardiovascular diseases. Second, sedentary lifestyles are common in cities due to desk jobs and limited green spaces. This increases the risk of obesity, diabetes, and mental health disorders. Lack of physical activity contributes to these conditions. Third, inadequate access to healthy food options, often called food deserts, affects nutrition. Fast food and processed items are more available than fresh produce. Additionally, overcrowding in urban areas can facilitate the spread of infectious diseases. Poor sanitation and limited healthcare facilities exacerbate this problem. However, cities also offer opportunities for health improvement. Public health campaigns can promote exercise and healthy eating. Green initiatives like parks and bike lanes encourage active lifestyles. Telemedicine and mobile health clinics can provide better access to care. Urban planning that prioritizes health, such as walkable neighborhoods and clean air policies, can mitigate these challenges. By addressing these issues proactively, we can create healthier urban environments for everyone. Stay tuned for more episodes.",
+      "description": "Podcast on urbanization and health.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "What health issue is caused by air pollution?",
+          "options": [
+            "Obesity",
+            "Respiratory problems",
+            "Mental health disorders",
+            "Infectious diseases"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "What contributes to sedentary lifestyles?",
+          "options": [
+            "Green spaces",
+            "Desk jobs and limited green spaces",
+            "Healthy food",
+            "Public transport"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What are food deserts?",
+          "options": [
+            "Areas with too much healthy food",
+            "Areas with inadequate access to healthy food",
+            "Fast food only zones",
+            "Fresh produce markets"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "What can promote active lifestyles?",
+          "options": [
+            "Overcrowding",
+            "Parks and bike lanes",
+            "Poor sanitation",
+            "Limited healthcare"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "listen-6",
+      "title": "Listening Practice 6",
+      "passage": "Good afternoon, ladies and gentlemen. I'm delighted to speak about the history and future of renewable energy. Renewable energy comes from sources that are naturally replenished, unlike fossil fuels. Solar power harnesses energy from the sun using photovoltaic panels. These panels convert sunlight into electricity, providing clean energy for homes and businesses. Wind energy uses turbines to capture wind power, generating electricity without emissions. Hydroelectric power comes from dams that control water flow to produce electricity. Geothermal energy taps into the Earth's heat for heating and cooling. These renewables are gaining popularity due to their environmental benefits and decreasing costs. Governments worldwide are investing in renewable infrastructure. For instance, the European Union aims to be carbon-neutral by 2050. Challenges include intermittency; solar and wind depend on weather conditions. Energy storage solutions like batteries are crucial for reliability. Offshore wind farms and floating solar panels are innovative solutions. The future looks promising with advancements in technology. Hydrogen fuel cells could store excess renewable energy. Smart grids will optimize energy distribution. As we transition to renewables, job creation in green industries is significant. Training programs are needed to prepare the workforce. Public awareness and education are key to acceptance. By embracing renewables, we can combat climate change and ensure sustainable energy for future generations. Thank you.",
+      "description": "Speech on renewable energy.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "What is renewable energy?",
+          "options": [
+            "Energy from fossil fuels",
+            "Energy from naturally replenished sources",
+            "Energy from nuclear power",
+            "Energy from coal"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "How do photovoltaic panels work?",
+          "options": [
+            "Capture wind",
+            "Convert sunlight into electricity",
+            "Control water flow",
+            "Tap Earth's heat"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What is a challenge for renewables?",
+          "options": [
+            "High costs",
+            "Intermittency due to weather",
+            "No government investment",
+            "Lack of technology"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "What could store excess renewable energy?",
+          "options": [
+            "Smart grids",
+            "Hydrogen fuel cells",
+            "Offshore wind farms",
+            "Floating solar panels"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "listen-7",
+      "title": "Listening Practice 7",
+      "passage": "Hello, everyone. Let's talk about the importance of mental health in the workplace. Mental health refers to our emotional, psychological, and social well-being. It affects how we think, feel, and act. In professional settings, good mental health leads to higher productivity, better decision-making, and stronger relationships. However, workplace stress is a common issue. Long hours, tight deadlines, and high expectations can lead to burnout. Symptoms include fatigue, irritability, and decreased motivation. To address this, companies should promote work-life balance. Flexible schedules and remote work options help employees manage personal responsibilities. Regular breaks and mindfulness sessions can reduce stress. Open communication is vital; employees should feel safe discussing mental health concerns without stigma. Training managers to recognize signs of distress is important. Employee assistance programs (EAPs) provide confidential counseling. Physical health also ties in; encouraging exercise and healthy eating supports mental well-being. Creating a positive work culture with recognition and support fosters resilience. For individuals, practicing self-care like hobbies and social connections is key. Seeking professional help when needed is crucial. By prioritizing mental health, workplaces become more inclusive and productive. Remember, mental health is just as important as physical health. Let's work together to create supportive environments.",
+      "description": "Discussion on workplace mental health.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "What does mental health affect?",
+          "options": [
+            "Only physical actions",
+            "How we think, feel, and act",
+            "Only productivity",
+            "Only relationships"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "What can lead to burnout?",
+          "options": [
+            "Flexible schedules",
+            "Long hours and tight deadlines",
+            "Regular breaks",
+            "Mindfulness sessions"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What should companies promote?",
+          "options": [
+            "More stress",
+            "Work-life balance",
+            "Stigma",
+            "Irritability"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "What do EAPs provide?",
+          "options": [
+            "Public counseling",
+            "Confidential counseling",
+            "Training managers",
+            "Physical exercise"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "listen-8",
+      "title": "Listening Practice 8",
+      "passage": "Welcome to our webinar on digital transformation in business. Digital transformation involves using digital technologies to fundamentally change how businesses operate and deliver value. It encompasses cloud computing, big data analytics, artificial intelligence, and the Internet of Things (IoT). Companies adopting these technologies gain competitive advantages. For example, data analytics can predict customer behavior, enabling personalized marketing. AI chatbots improve customer service by handling inquiries 24/7. IoT devices monitor equipment in real-time, reducing downtime. However, transformation requires cultural change. Employees need training to adapt to new tools. Resistance to change is common, so leadership must communicate benefits clearly. Cybersecurity becomes critical as digital systems are vulnerable to attacks. Implementing robust security measures protects data. Scalability is another consideration; systems must grow with the business. Starting small with pilot projects allows testing before full implementation. Measuring success through KPIs like efficiency gains and revenue growth is essential. The pandemic accelerated digital adoption, with remote work becoming standard. Future trends include blockchain for secure transactions and augmented reality for training. Small businesses can start with affordable tools like cloud storage. Ultimately, digital transformation leads to innovation and sustainability. Embrace the change to stay relevant in the digital age.",
+      "description": "Webinar on digital transformation.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "What does digital transformation involve?",
+          "options": [
+            "Ignoring technology",
+            "Using digital technologies to change operations",
+            "Sticking to traditional methods",
+            "Avoiding value delivery"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "What can data analytics do?",
+          "options": [
+            "Ignore customer behavior",
+            "Predict customer behavior",
+            "Reduce marketing",
+            "Limit personalization"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What is critical for digital systems?",
+          "options": [
+            "No security",
+            "Cybersecurity",
+            "Resistance to change",
+            "Small pilot projects"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "What accelerated digital adoption?",
+          "options": [
+            "Traditional methods",
+            "The pandemic",
+            "Small businesses",
+            "Blockchain"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "listen-9",
+      "title": "Listening Practice 9",
+      "passage": "Good evening, book lovers. Tonight, we're exploring the evolution of literature in the digital age. Traditional books have given way to e-books, audiobooks, and interactive digital formats. E-readers like Kindle allow carrying thousands of books in one device. Audiobooks provide accessibility for visually impaired readers and multitasking listeners. Digital platforms enable self-publishing, democratizing literature. Authors can reach global audiences without publishers. However, concerns about screen time and eye strain persist. Print books offer tactile experiences and no battery worries. The rise of social media influences writing styles, with shorter, engaging content. BookTok on TikTok has boosted young adult fiction sales. Literary festivals now include virtual events. Libraries are digitizing collections for online access. Despite changes, storytelling remains core. Genres evolve with societal issues, like climate fiction addressing environmental concerns. Translation tools make literature more accessible across languages. The future may see AI-generated stories, raising questions about creativity. Yet, human emotion and imagination drive true literature. Reading fosters empathy and critical thinking. In this digital era, books continue to connect us, inspire us, and change us. Keep reading, keep dreaming.",
+      "description": "Talk on digital literature.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "What allows carrying thousands of books?",
+          "options": [
+            "Print books",
+            "E-readers like Kindle",
+            "Audiobooks",
+            "Interactive formats"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "What does self-publishing democratize?",
+          "options": [
+            "Publishers only",
+            "Literature",
+            "Traditional books",
+            "Screen time"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What influences writing styles?",
+          "options": [
+            "Tactile experiences",
+            "Social media",
+            "No battery worries",
+            "Print books"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "What remains core to literature?",
+          "options": [
+            "Digital formats",
+            "Storytelling",
+            "AI-generated stories",
+            "Virtual events"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "listen-10",
+      "title": "Listening Practice 10",
+      "passage": "Hello, travelers. Let's discuss the benefits and challenges of ecotourism. Ecotourism involves responsible travel to natural areas that conserves the environment, sustains local well-being, and involves education. It differs from mass tourism by minimizing impact. Benefits include economic growth for local communities through jobs in guiding and hospitality. Conservation efforts are funded by tourist fees. Visitors learn about ecosystems and cultural heritage. However, challenges exist. Overtourism can strain resources and habitats. Poorly managed ecotourism leads to pollution and wildlife disturbance. Ensuring authentic experiences requires regulation. Certification programs like Green Key verify sustainable practices. Community involvement is crucial; locals should benefit directly. Education for tourists on low-impact behaviors is essential. Carrying out waste, respecting wildlife, and supporting local businesses help. Technology aids with apps for tracking carbon footprints. Virtual reality previews destinations to reduce unnecessary travel. The future of ecotourism lies in balancing enjoyment with preservation. By choosing wisely, travelers contribute to a sustainable world. Happy travels!",
+      "description": "Discussion on ecotourism.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "What does ecotourism involve?",
+          "options": [
+            "Mass tourism",
+            "Responsible travel that conserves environment",
+            "Ignoring local well-being",
+            "No education"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "What is a benefit of ecotourism?",
+          "options": [
+            "Straining resources",
+            "Economic growth for communities",
+            "Pollution",
+            "Wildlife disturbance"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What can lead to poor management?",
+          "options": [
+            "Regulation",
+            "Overtourism",
+            "Certification programs",
+            "Community involvement"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "What helps low-impact behaviors?",
+          "options": [
+            "Increasing waste",
+            "Education for tourists",
+            "Disturbing wildlife",
+            "Ignoring local businesses"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "listen-11",
+      "title": "Listening Practice 11",
+      "passage": "Greetings, innovators. Today, we're examining the role of biotechnology in agriculture. Biotechnology uses living systems and organisms to develop products. In farming, genetically modified (GM) crops resist pests and herbicides, increasing yields. Bt cotton produces toxins killing bollworms. Golden rice provides vitamin A to combat deficiency. Drought-resistant maize withstands water scarcity. However, controversies surround GM foods. Concerns include environmental impact, like gene flow to wild plants. Health risks are debated, though extensively tested. Labeling requirements vary by country. Organic farming advocates oppose GM due to perceived unnaturalness. Alternatives like CRISPR edit genes precisely without foreign DNA. Vertical farming uses biotechnology for soil-less cultivation in urban areas. Precision agriculture employs sensors and AI for optimal resource use. Biotechnology addresses global challenges like food security and climate change. With a growing population, innovations are vital. Ethical considerations and public acceptance are key. Regulations ensure safety. The future holds promise for sustainable, nutritious food production. Embrace biotechnology for a better world.",
+      "description": "Lecture on biotechnology in agriculture.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "What do GM crops resist?",
+          "options": [
+            "Nutrients",
+            "Pests and herbicides",
+            "Water scarcity",
+            "Vitamin deficiency"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "What does golden rice provide?",
+          "options": [
+            "Toxins",
+            "Vitamin A",
+            "Drought resistance",
+            "Herbicide resistance"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What is a concern with GM foods?",
+          "options": [
+            "No testing",
+            "Environmental impact",
+            "No labeling",
+            "Support from organic farming"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "What does precision agriculture employ?",
+          "options": [
+            "Soil-less cultivation",
+            "Sensors and AI",
+            "Gene editing",
+            "Vertical farming"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "listen-12",
+      "title": "Listening Practice 12",
+      "passage": "Good morning, historians. We're exploring the impact of the Industrial Revolution on society. Beginning in Britain in the late 18th century, it transformed economies from agrarian to industrial. Steam engines powered factories, increasing production. Textile machinery like the spinning jenny revolutionized clothing manufacture. Transportation improved with railways and canals, facilitating trade. Urbanization surged as people moved to cities for work. Living conditions were harsh; overcrowding led to slums and disease. Child labor was common, with long hours in dangerous environments. However, it laid foundations for modern society. Inventions like the telephone and light bulb followed. Education became more accessible, though initially for the elite. Women's roles changed as they entered the workforce. Economic growth raised living standards eventually. The revolution spread globally, influencing colonies. Environmental consequences included pollution and deforestation. Labor movements fought for rights, leading to unions and laws. Today, we reflect on its legacy. It brought progress but at a human cost. Understanding this helps us navigate current technological changes. The Industrial Revolution shaped the world we live in.",
+      "description": "Historical overview of Industrial Revolution.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Where did the Industrial Revolution begin?",
+          "options": [
+            "France",
+            "Britain",
+            "Germany",
+            "America"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "What powered factories?",
+          "options": [
+            "Water wheels",
+            "Steam engines",
+            "Windmills",
+            "Electricity"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What was a negative impact?",
+          "options": [
+            "Economic growth",
+            "Overcrowding and disease",
+            "Improved transportation",
+            "Increased production"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "What did labor movements lead to?",
+          "options": [
+            "More child labor",
+            "Unions and laws",
+            "Slums",
+            "Pollution"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    }
+  ]
+}

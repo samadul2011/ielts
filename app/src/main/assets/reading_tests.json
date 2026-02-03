@@ -1,0 +1,716 @@
+[
+  {
+    "id": "reading-1",
+      "title": "Reading Test 1",
+      "passage": "The quick growth of online learning has changed how students access education. In many countries, mobile devices are now the primary way students read articles, watch lectures, and submit assignments. This shift has improved access for rural learners but also introduced challenges, such as unstable internet connections and limited digital skills. Teachers increasingly provide short, focused materials so students can learn in small time blocks. As a result, learners often combine traditional textbooks with online videos and interactive quizzes. While online learning saves time and travel costs, it cannot fully replace face-to-face classroom discussion for many students.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "What is the main idea of the passage?",
+          "options": [
+            "Online learning has replaced traditional education everywhere",
+            "Online learning has expanded access but has challenges",
+            "Mobile devices are not used for study",
+            "Classrooms are no longer needed"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "Why do teachers provide short materials?",
+          "options": [
+            "Students prefer long lectures",
+            "To reduce the cost of textbooks",
+            "So students can learn in small time blocks",
+            "Because online learning is temporary"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "id": "q3",
+          "prompt": "Which challenge is mentioned?",
+          "options": [
+            "Unstable internet connections",
+            "Too many classrooms",
+            "No mobile devices",
+            "Too many teachers"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "q4",
+          "prompt": "What do learners combine according to the passage?",
+          "options": [
+            "Only online videos",
+            "Traditional textbooks with online videos and quizzes",
+            "Only traditional textbooks",
+            "Face-to-face classes only"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "reading-2",
+      "title": "Reading Test 2",
+      "passage": "Climate change is one of the most pressing issues facing humanity today. Rising temperatures are causing glaciers to melt, sea levels to rise, and extreme weather events to become more frequent. Scientists agree that human activities, particularly the burning of fossil fuels, are the primary cause. To mitigate the effects, countries around the world are implementing policies to reduce carbon emissions, promote renewable energy, and protect forests. However, progress is slow due to economic interests and political disagreements. Individuals can also contribute by reducing energy consumption, recycling, and supporting sustainable products. Education plays a crucial role in raising awareness and encouraging action.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "What is causing climate change according to the passage?",
+          "options": [
+            "Natural disasters",
+            "Human activities like burning fossil fuels",
+            "Rising sea levels",
+            "Extreme weather"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "What can individuals do to help?",
+          "options": [
+            "Increase energy consumption",
+            "Reduce energy use and recycle",
+            "Ignore sustainable products",
+            "Avoid education"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "Why is progress slow?",
+          "options": [
+            "Lack of scientific agreement",
+            "Economic and political reasons",
+            "Too much education",
+            "Fast technological advances"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "What role does education play?",
+          "options": [
+            "No role mentioned",
+            "Raising awareness and encouraging action",
+            "Increasing emissions",
+            "Slowing progress"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "reading-3",
+      "title": "Reading Test 3",
+      "passage": "The rapid advancement of artificial intelligence (AI) is transforming various industries. In healthcare, AI algorithms can analyze medical images to detect diseases early, potentially saving lives. In transportation, self-driving cars powered by AI promise to reduce accidents and improve traffic flow. However, AI also raises ethical concerns, such as job displacement and privacy issues. As AI systems become more sophisticated, there is a growing need for regulations to ensure they are used responsibly. Experts emphasize the importance of combining AI with human oversight to maximize benefits while minimizing risks. The future of AI depends on how society balances innovation with ethical considerations.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "How is AI used in healthcare?",
+          "options": [
+            "To replace doctors entirely",
+            "To analyze images and detect diseases",
+            "To increase medical costs",
+            "To ignore patient data"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "What ethical concern is mentioned?",
+          "options": [
+            "AI making jobs better",
+            "Job displacement and privacy",
+            "More human oversight",
+            "Faster innovation"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What is needed for AI?",
+          "options": [
+            "No regulations",
+            "Regulations and human oversight",
+            "Only innovation",
+            "Ignoring ethics"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "What does the future of AI depend on?",
+          "options": [
+            "Only innovation",
+            "Balancing innovation with ethical considerations",
+            "Ignoring society",
+            "Removing human oversight"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "reading-4",
+      "title": "Reading Test 4",
+      "passage": "Wildlife conservation efforts have become increasingly important as species face extinction due to habitat loss, poaching, and climate change. National parks and reserves play a vital role in protecting endangered animals and their habitats. Conservationists work to restore ecosystems, reintroduce species, and educate the public about the importance of biodiversity. International agreements, such as the Convention on International Trade in Endangered Species (CITES), help regulate the trade of wildlife products. Community involvement is key, as local people can participate in monitoring and sustainable practices. Despite challenges, success stories like the recovery of the giant panda show that dedicated efforts can make a difference.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "What threatens wildlife?",
+          "options": [
+            "National parks",
+            "Habitat loss, poaching, climate change",
+            "Conservation efforts",
+            "International agreements"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "What is CITES?",
+          "options": [
+            "A type of animal",
+            "An agreement to regulate wildlife trade",
+            "A national park",
+            "A conservation method"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "Why is community involvement important?",
+          "options": [
+            "To ignore monitoring",
+            "For monitoring and sustainable practices",
+            "To avoid education",
+            "To increase poaching"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "What success story is mentioned?",
+          "options": [
+            "Extinction of species",
+            "Recovery of the giant panda",
+            "Habitat destruction",
+            "Increased poaching"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "reading-5",
+      "title": "Reading Test 5",
+      "passage": "Urbanization is accelerating worldwide, with more people moving to cities for better job opportunities and living standards. This trend has led to the development of megacities, which face challenges like overcrowding, pollution, and inadequate infrastructure. City planners are adopting sustainable practices, such as green spaces, efficient public transport, and renewable energy sources. Smart city technologies, including IoT sensors and data analytics, help manage traffic and waste. However, urbanization also displaces rural populations and strains natural resources. Balancing urban growth with environmental protection is crucial for future development.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "What drives urbanization?",
+          "options": [
+            "Poor living standards",
+            "Better job opportunities and living standards",
+            "Rural overcrowding",
+            "Lack of infrastructure"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "What challenges do megacities face?",
+          "options": [
+            "Too few people",
+            "Overcrowding, pollution, inadequate infrastructure",
+            "Excess green spaces",
+            "Efficient transport"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What helps manage cities?",
+          "options": [
+            "Ignoring data",
+            "Smart technologies like IoT sensors",
+            "Increasing pollution",
+            "Reducing public transport"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "What is crucial for future development?",
+          "options": [
+            "Unlimited urban growth",
+            "Balancing growth with environmental protection",
+            "Ignoring natural resources",
+            "Displacing rural populations"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "reading-6",
+      "title": "Reading Test 6",
+      "passage": "The history of the internet began in the 1960s with ARPANET, a network developed by the U.S. Department of Defense. Initially designed for military communication, it evolved into a global system connecting computers worldwide. The World Wide Web, invented by Tim Berners-Lee in 1989, made information accessible through browsers and hyperlinks. Today, the internet enables instant communication, e-commerce, and access to vast knowledge. However, it also poses risks like cyber threats, misinformation, and privacy breaches. Governments and organizations are working on regulations to ensure a safe and equitable digital environment.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "What was ARPANET's original purpose?",
+          "options": [
+            "Global e-commerce",
+            "Military communication",
+            "Web browsing",
+            "Social media"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "Who invented the World Wide Web?",
+          "options": [
+            "U.S. Department of Defense",
+            "Tim Berners-Lee",
+            "Internet users",
+            "Governments"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What risks does the internet pose?",
+          "options": [
+            "Lack of information",
+            "Cyber threats and misinformation",
+            "Too much privacy",
+            "No communication"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "What does the internet enable today?",
+          "options": [
+            "Only military communication",
+            "Instant communication, e-commerce, and knowledge access",
+            "Limited information access",
+            "No global connectivity"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "reading-7",
+      "title": "Reading Test 7",
+      "passage": "Renewable energy sources, such as solar, wind, and hydroelectric power, are gaining popularity as alternatives to fossil fuels. Solar panels convert sunlight into electricity, while wind turbines harness wind energy. Hydroelectric dams generate power from flowing water. These sources are sustainable and produce less pollution than coal or oil. However, they require significant initial investment and can have environmental impacts, like habitat disruption. Governments worldwide are incentivizing renewable adoption through subsidies and policies. Transitioning to renewables is essential for combating climate change and ensuring energy security.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "What are examples of renewable energy?",
+          "options": [
+            "Coal and oil",
+            "Solar, wind, hydroelectric",
+            "Nuclear fission",
+            "Fossil fuels"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "Why are renewables gaining popularity?",
+          "options": [
+            "High pollution",
+            "Sustainability and less pollution",
+            "High costs",
+            "Environmental damage"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What challenges do renewables face?",
+          "options": [
+            "No investment needed",
+            "Initial investment and environmental impacts",
+            "No government support",
+            "Increased pollution"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "Why is transitioning to renewables essential?",
+          "options": [
+            "To increase fossil fuel use",
+            "For combating climate change and energy security",
+            "To disrupt habitats",
+            "To avoid subsidies"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "reading-8",
+      "title": "Reading Test 8",
+      "passage": "Mental health awareness has increased significantly in recent years, leading to better understanding and treatment of conditions like depression and anxiety. Stigma surrounding mental illness is decreasing, encouraging people to seek help. Therapies such as cognitive-behavioral therapy (CBT) and medication are effective treatments. Workplace mental health programs promote well-being and productivity. However, access to care remains unequal, particularly in low-income areas. Education and community support are vital for addressing mental health challenges and fostering resilience.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "What has increased awareness of?",
+          "options": [
+            "Physical health only",
+            "Mental health conditions",
+            "Stigma increase",
+            "Ignoring treatment"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "What is an effective therapy?",
+          "options": [
+            "Avoiding medication",
+            "Cognitive-behavioral therapy",
+            "Increasing stigma",
+            "No workplace programs"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What remains a challenge?",
+          "options": [
+            "Equal access to care",
+            "Unequal access to care",
+            "Too much education",
+            "No community support"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "What is happening to stigma around mental illness?",
+          "options": [
+            "Increasing rapidly",
+            "Decreasing, encouraging people to seek help",
+            "Staying the same",
+            "Being ignored"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "reading-9",
+      "title": "Reading Test 9",
+      "passage": "Globalization has interconnected economies, cultures, and societies through trade, technology, and migration. It has boosted economic growth by enabling access to larger markets and cheaper goods. Cultural exchange has enriched societies with diverse foods, music, and traditions. However, globalization also leads to job displacement in some sectors and cultural homogenization. Environmental concerns arise from increased transportation and production. Multilateral organizations like the WTO facilitate fair trade. Balancing the benefits and drawbacks of globalization is key to sustainable development.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "How has globalization boosted economies?",
+          "options": [
+            "Limiting markets",
+            "Access to larger markets and cheaper goods",
+            "Increasing job displacement",
+            "Cultural isolation"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "What is a drawback of globalization?",
+          "options": [
+            "Cultural enrichment",
+            "Job displacement and homogenization",
+            "Fair trade",
+            "Economic growth"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What facilitates fair trade?",
+          "options": [
+            "Environmental concerns",
+            "Multilateral organizations like WTO",
+            "Increased transportation",
+            "Cultural exchange"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "How has cultural exchange affected societies?",
+          "options": [
+            "Limited diversity",
+            "Enriched with diverse foods, music, and traditions",
+            "Cultural isolation",
+            "No impact"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "reading-10",
+      "title": "Reading Test 10",
+      "passage": "The field of biotechnology is advancing rapidly, with applications in medicine, agriculture, and environmental science. Genetic engineering allows modification of crops for better yields and resistance to pests. In medicine, CRISPR technology edits genes to treat genetic disorders. Bioremediation uses microorganisms to clean polluted sites. However, ethical issues like gene editing in humans raise concerns about safety and equity. Regulations are needed to ensure responsible use. Biotechnology holds promise for solving global challenges like food security and disease.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "What is an application of biotechnology?",
+          "options": [
+            "Increasing pollution",
+            "Genetic engineering of crops",
+            "Ignoring medicine",
+            "No environmental science"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "What does CRISPR do?",
+          "options": [
+            "Pollutes sites",
+            "Edits genes to treat disorders",
+            "Modifies pests",
+            "Reduces yields"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What ethical issues exist?",
+          "options": [
+            "No regulations needed",
+            "Gene editing safety and equity",
+            "Responsible use",
+            "Solving challenges"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "What promise does biotechnology hold?",
+          "options": [
+            "Increasing pollution",
+            "Solving food security and disease challenges",
+            "No applications",
+            "Avoiding regulations"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "reading-11",
+      "title": "Reading Test 11",
+      "passage": "Space exploration has expanded our understanding of the universe. Missions to the Moon and Mars have provided data on planetary geology and potential for life. The International Space Station (ISS) facilitates research in microgravity. Private companies like SpaceX are making space travel more accessible. However, space debris poses risks to satellites and spacecraft. International cooperation is essential for sustainable exploration. Future goals include colonizing other planets and harnessing space resources.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "What has space exploration expanded?",
+          "options": [
+            "Earth's pollution",
+            "Understanding of the universe",
+            "Private companies only",
+            "Space debris"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "What is the ISS used for?",
+          "options": [
+            "Increasing debris",
+            "Research in microgravity",
+            "Private travel",
+            "Ignoring cooperation"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What poses risks in space?",
+          "options": [
+            "International cooperation",
+            "Space debris",
+            "Sustainable exploration",
+            "Colonizing planets"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "What are future goals of space exploration?",
+          "options": [
+            "Increasing debris only",
+            "Colonizing planets and harnessing resources",
+            "Stopping all missions",
+            "Ignoring cooperation"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "reading-12",
+      "title": "Reading Test 12",
+      "passage": "Digital literacy is crucial in the modern world, encompassing the ability to use technology effectively. It includes skills like navigating the internet, evaluating information, and creating digital content. Schools are integrating digital literacy into curricula to prepare students for the workforce. However, the digital divide affects access, particularly in rural areas. Cybersecurity awareness helps protect against online threats. Promoting digital literacy empowers individuals and bridges societal gaps.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "What does digital literacy include?",
+          "options": [
+            "Ignoring technology",
+            "Using technology and evaluating information",
+            "No internet navigation",
+            "Avoiding content creation"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "What affects access to digital literacy?",
+          "options": [
+            "Urban areas only",
+            "The digital divide",
+            "Integrated curricula",
+            "Cybersecurity"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What does digital literacy empower?",
+          "options": [
+            "Increasing gaps",
+            "Individuals and bridging gaps",
+            "Online threats",
+            "No workforce preparation"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "What helps protect against online threats?",
+          "options": [
+            "Ignoring technology",
+            "Cybersecurity awareness",
+            "Avoiding the internet",
+            "No education"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "reading-13",
+      "title": "Reading Test 13",
+      "passage": "Ocean conservation is vital for maintaining marine ecosystems. Overfishing, pollution, and climate change threaten biodiversity. Marine protected areas (MPAs) safeguard habitats and allow recovery. Sustainable fishing practices reduce overexploitation. Plastic pollution harms wildlife and enters the food chain. International efforts like the Paris Agreement address ocean warming. Community education and policy enforcement are key to preserving oceans for future generations.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "What threatens ocean biodiversity?",
+          "options": [
+            "Marine protected areas",
+            "Overfishing, pollution, climate change",
+            "Sustainable practices",
+            "International efforts"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "What do MPAs do?",
+          "options": [
+            "Increase pollution",
+            "Safeguard habitats and allow recovery",
+            "Harm wildlife",
+            "Enter food chain"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What is key to preserving oceans?",
+          "options": [
+            "Ignoring education",
+            "Community education and policy",
+            "Plastic pollution",
+            "Overexploitation"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "How does plastic pollution affect marine life?",
+          "options": [
+            "No impact",
+            "Harms wildlife and enters food chain",
+            "Helps biodiversity",
+            "Protects habitats"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "reading-14",
+      "title": "Reading Test 14",
+      "passage": "The evolution of transportation has transformed societies. From horse-drawn carriages to electric vehicles, innovations have improved mobility and efficiency. High-speed rail connects cities quickly, reducing air travel. Autonomous vehicles promise safer roads. However, transportation contributes to emissions and urban congestion. Sustainable options like biking and public transit mitigate these issues. Investment in infrastructure supports economic growth. Future trends include hyperloop technology and urban air mobility.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "How has transportation evolved?",
+          "options": [
+            "From electric to horse-drawn",
+            "From carriages to electric vehicles",
+            "Reducing mobility",
+            "Increasing inefficiency"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q2",
+          "prompt": "What do autonomous vehicles promise?",
+          "options": [
+            "More congestion",
+            "Safer roads",
+            "Higher emissions",
+            "Less public transit"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q3",
+          "prompt": "What mitigates transportation issues?",
+          "options": [
+            "Urban congestion",
+            "Sustainable options like biking",
+            "No investment",
+            "Ignoring infrastructure"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "id": "q4",
+          "prompt": "What future trends are mentioned?",
+          "options": [
+            "Horse-drawn carriages",
+            "Hyperloop technology and urban air mobility",
+            "More emissions",
+            "Less infrastructure"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    }
+  ]
