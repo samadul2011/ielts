@@ -438,6 +438,16 @@
                 android:text="✉️ samadul2011@gmail.com"
                 android:textAppearance="@style/TextAppearance.Material3.BodySmall"
                 android:textColor="#666666" />
+
+            <TextView
+                android:id="@+id/githubLink"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="https://github.com/samadul2011"
+                android:autoLink="web"
+                android:textAppearance="@style/TextAppearance.Material3.BodySmall"
+                android:textColor="@color/black" />
         </LinearLayout>
     </androidx.cardview.widget.CardView>
 
